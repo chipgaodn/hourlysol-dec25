@@ -36,7 +36,9 @@ MAX_WEIGHT = 0.15
 STOP_LOSS = -0.04           # exit at -4% vs cost
 TAKE_PROFIT = 0.09          # exit at +9% vs cost
 TRAIL_ARM = 0.015           # trailing stop arms after +1.5%
-TRAIL_GIVEBACK = 0.035      # ...and exits on a 3.5% fall from the peak
+TRAIL_GIVEBACK = 0.025      # ...and exits on a 2.5% fall from the peak
+                            # (dev-window replay: hourly bounces fade fast,
+                            #  a tighter trail kept more of each move)
 TIME_STOP_BARS = 30
 COOLDOWN_BARS = 6
 DD_HALT_BUYS = 0.08
